@@ -1,0 +1,15 @@
+# Environment and secrets
+.env
+
+# Generated data and logs
+data/*.csv
+logs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS / editor
+.DS_Store
+.vscode/
