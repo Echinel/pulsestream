@@ -1,2 +1,7 @@
+cffi==2.1.1
+cryptography==51.0.1
 Faker==40.69.0
+pycparser==3.12
+PyMySQL==1.2.4
+python-dotenv==1.2.4
 tzdata==2026.6
